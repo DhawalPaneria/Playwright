@@ -1,0 +1,7 @@
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "testuser{{timestamp}}@gmail.com",
+  "password": "Password123",
+  "confirmPassword": "Password123"
+}

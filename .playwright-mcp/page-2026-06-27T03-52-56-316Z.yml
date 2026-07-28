@@ -1,0 +1,809 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "logo area" [ref=e5] [cursor=pointer]:
+      - /url: https://www.kapruka.com
+      - img "logo area" [ref=e6]
+    - generic [ref=e10]:
+      - textbox "SEARCH PRODUCTS.." [ref=e11]
+      - button "online search" [ref=e12] [cursor=pointer]:
+        - img "Search" [ref=e13]
+    - generic [ref=e14]:
+      - combobox "Select Currency" [ref=e15]:
+        - option "INR" [selected]
+        - option "USD"
+      - combobox "Select language" [ref=e16]:
+        - option "Lang"
+        - option "සිං"
+        - option "Eng" [selected]
+      - link [ref=e19] [cursor=pointer]:
+        - /url: /shops/checkout/deliveryCartViewPage.jsp
+        - img [ref=e22]
+      - link "Check Order Status" [ref=e27] [cursor=pointer]:
+        - /url: https://www.kapruka.com/contactUs/orderStatus.jsp
+        - img "status" [ref=e28]
+      - link "Login to Your Account" [ref=e30] [cursor=pointer]:
+        - /url: https://www.kapruka.com/shops/customerAccounts/accountLogin.jsp
+        - img [ref=e31]
+  - list [ref=e35]:
+    - listitem [ref=e36]:
+      - generic [ref=e38] [cursor=pointer]: All Categories
+    - listitem [ref=e39]:
+      - link "Same Day Rush delivery" [ref=e40] [cursor=pointer]:
+        - /url: https://www.kapruka.com/online/samedaydelivery
+        - img "Same Day" [ref=e42]
+        - generic [ref=e43]: Rush delivery
+    - listitem [ref=e44]:
+      - link "On Sale" [ref=e45] [cursor=pointer]:
+        - /url: https://www.kapruka.com/online/promotions
+        - generic [ref=e47]: On Sale
+    - listitem [ref=e48]:
+      - link "Events" [ref=e49] [cursor=pointer]:
+        - /url: https://www.kapruka.com/shops/events_home.jsp
+        - generic [ref=e51]: Events
+    - listitem [ref=e52]:
+      - link "Brands" [ref=e53] [cursor=pointer]:
+        - /url: https://www.kapruka.com/online_brands.jsp
+        - generic [ref=e55]: Brands
+    - listitem [ref=e56]:
+      - link "For You" [ref=e57] [cursor=pointer]:
+        - /url: https://www.kapruka.com/online/combogifts
+        - generic [ref=e59]: For You
+  - link "Sri Lanka's Largest Online Shop" [ref=e62] [cursor=pointer]:
+    - /url: https://www.kapruka.com/online/childrensday
+    - img "Sri Lanka's Largest Online Shop" [ref=e63]
+  - generic [ref=e65]:
+    - link "Cakes Image Cakes" [ref=e66] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/cakes
+      - img "Cakes Image" [ref=e68]
+      - generic [ref=e69]: Cakes
+    - link "Flowers Image Flowers" [ref=e70] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/flowers
+      - img "Flowers Image" [ref=e72]
+      - generic [ref=e73]: Flowers
+    - link "Chocolates Image Chocolates" [ref=e74] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/chocolates
+      - img "Chocolates Image" [ref=e76]
+      - generic [ref=e77]: Chocolates
+    - link "Clothing Image Clothing" [ref=e78] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/clothing
+      - img "Clothing Image" [ref=e80]
+      - generic [ref=e81]: Clothing
+    - link "Electronics Image Electronics" [ref=e82] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/electronics
+      - img "Electronics Image" [ref=e84]
+      - generic [ref=e85]: Electronics
+    - link "fashion Image Fashion" [ref=e86] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/fashion
+      - img "fashion Image" [ref=e88]
+      - generic [ref=e89]: Fashion
+    - link "Food & Restaurants Image Food & Restaurants" [ref=e90] [cursor=pointer]:
+      - /url: https://www.kapruka.com/shops/specialGifts/food_home_page.jsp
+      - img "Food & Restaurants Image" [ref=e92]
+      - generic [ref=e93]: Food & Restaurants
+    - link "Fruit Baskets Image Fruits" [ref=e94] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/fruitbaskets
+      - img "Fruit Baskets Image" [ref=e96]
+      - generic [ref=e97]: Fruits
+    - link "Soft Toys Image Soft Toys & Kids Toys" [ref=e98] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/softtoy
+      - img "Soft Toys Image" [ref=e100]
+      - generic [ref=e101]: Soft Toys & Kids Toys
+    - link "Grocery Items Image Grocery & Hampers" [ref=e102] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/grocery
+      - img "Grocery Items Image" [ref=e104]
+      - generic [ref=e105]: Grocery & Hampers
+    - link "Greeting Cards Image Greeting Cards & Party Supplies" [ref=e106] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/greetingcards
+      - img "Greeting Cards Image" [ref=e108]
+      - generic [ref=e109]: Greeting Cards & Party Supplies
+    - link "Sports and Bicycles Image Sports and Bicycles" [ref=e110] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/sports
+      - img "Sports and Bicycles Image" [ref=e112]
+      - generic [ref=e113]: Sports and Bicycles
+    - link "Mother and Baby Image Mother and Baby" [ref=e114] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/baby
+      - img "Mother and Baby Image" [ref=e116]
+      - generic [ref=e117]: Mother and Baby
+    - link "Jewellery and Watches Image Jewellery and Watches" [ref=e118] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/jewellery
+      - img "Jewellery and Watches Image" [ref=e120]
+      - generic [ref=e121]: Jewellery and Watches
+    - link "Cosmetics Image Cosmetics & Perfumes" [ref=e122] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/cosmetics
+      - img "Cosmetics Image" [ref=e124]
+      - generic [ref=e125]: Cosmetics & Perfumes
+    - link "Customgifts Image Customized Gifts" [ref=e126] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/customizedGifts
+      - img "Customgifts Image" [ref=e128]
+      - generic [ref=e129]: Customized Gifts
+    - link "Health and wellness Image Health and Wellness" [ref=e130] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/pharmacy
+      - img "Health and wellness Image" [ref=e132]
+      - generic [ref=e133]: Health and Wellness
+    - link "Home & Lifestyle Image Home & Lifestyle" [ref=e134] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/home_lifestyle
+      - img "Home & Lifestyle Image" [ref=e136]
+      - generic [ref=e137]: Home & Lifestyle
+    - link "Combo and Gift Sets Image Combo and Gift Sets" [ref=e138] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/giftset
+      - img "Combo and Gift Sets Image" [ref=e140]
+      - generic [ref=e141]: Combo and Gift Sets
+    - link "Books Books & Stationery" [ref=e142] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/books
+      - img "Books" [ref=e144]
+      - generic [ref=e145]: Books & Stationery
+  - generic [ref=e147]:
+    - generic [ref=e148]:
+      - heading "Featured Products" [level=2] [ref=e149]
+      - link "Browse All Products" [ref=e150] [cursor=pointer]:
+        - /url: https://www.kapruka.com/shops/deliveryCatalogCompact_wide.jsp
+        - text: Browse All Products
+        - img [ref=e151]
+    - generic [ref=e155]:
+      - link "Chocolate Bliss Gateau Cake Online for cakes Chocolate Bliss Gateau Cake US$25.22 ≈ ₹2,388" [ref=e157] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/chocolate-bliss-gateau-cake/kid/cake00ka001514
+        - img "Chocolate Bliss Gateau Cake Online for cakes" [ref=e158]
+        - generic [ref=e159]:
+          - generic [ref=e160]: Chocolate Bliss Gateau Cake
+          - generic [ref=e163]: US$25.22 ≈ ₹2,388
+      - link "Best Seller Purple Petals Birthday Surprise Combo With Loaf Ribbon Cake And Bouquet Buy NA Online for specialGifts Purple Petals Birthday Surprise Combo With Loaf Ribbon Cake And Bouquet US$29.06 ≈ ₹2,751" [ref=e165] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/purple-petals-birthday-surpris/kid/combockfl64
+        - generic [ref=e166]: Best Seller
+        - img "Purple Petals Birthday Surprise Combo With Loaf Ribbon Cake And Bouquet Buy NA Online for specialGifts" [ref=e167]
+        - generic [ref=e168]:
+          - generic [ref=e169]: Purple Petals Birthday Surprise Combo With Loaf Ribbon Cake And Bouquet
+          - generic [ref=e172]: US$29.06 ≈ ₹2,751
+      - link "Rambutan 50 Pack Buy NA Online for specialGifts Rambutan 50 Pack US$4.17 ≈ ₹394" [ref=e174] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/rambutan-50-pack/kid/fruits00299
+        - img "Rambutan 50 Pack Buy NA Online for specialGifts" [ref=e175]
+        - generic [ref=e176]:
+          - generic [ref=e177]: Rambutan 50 Pack
+          - generic [ref=e180]: US$4.17 ≈ ₹394
+      - link "Ccuk Classic Beauty Gift Collection Buy British Cosmetics Online for specialGifts Ccuk Classic Beauty Gift Collection US$34.74 ≈ ₹3,289" [ref=e182] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/ccuk-classic-beauty-gift-colle/kid/cosmetics001743
+        - img "Ccuk Classic Beauty Gift Collection Buy British Cosmetics Online for specialGifts" [ref=e183]
+        - generic [ref=e184]:
+          - generic [ref=e185]: Ccuk Classic Beauty Gift Collection
+          - generic [ref=e188]: US$34.74 ≈ ₹3,289
+      - 'link "Rustic Tree-Shaped Desk Organizer With Photo Frame 4``x6`` Buy NA Online for specialGifts Rustic Tree-shaped Desk Organizer With Photo Frame 4``x6`` US$11.85 ≈ ₹1,122" [ref=e190] [cursor=pointer]':
+        - /url: https://www.kapruka.com/buyonline/rustic-tree-shaped-desk-organi/kid/customgift0083
+        - 'img "Rustic Tree-Shaped Desk Organizer With Photo Frame 4``x6`` Buy NA Online for specialGifts" [ref=e191]'
+        - generic [ref=e192]:
+          - generic [ref=e193]: "Rustic Tree-shaped Desk Organizer With Photo Frame 4``x6``"
+          - generic [ref=e196]: US$11.85 ≈ ₹1,122
+      - 'link "Best Seller Luxurious `All My Love` Combo with Ribbon Cake and 40 Red Roses Bouquet Buy NA Online for specialGifts 15% off Luxurious `all My Love` Combo With Ribbon Cake And 40 Red Roses Bouquet US$142.73 ≈ ₹13,516 US$121.32 ≈ ₹11,489" [ref=e198] [cursor=pointer]':
+        - /url: https://www.kapruka.com/buyonline/luxurious-all-my-love-combo-wi/kid/combockfl54
+        - generic [ref=e199]: Best Seller
+        - 'img "Luxurious `All My Love` Combo with Ribbon Cake and 40 Red Roses Bouquet Buy NA Online for specialGifts" [ref=e200]'
+        - generic [ref=e201]: 15% off
+        - generic [ref=e202]:
+          - generic [ref=e203]: "Luxurious `all My Love` Combo With Ribbon Cake And 40 Red Roses Bouquet"
+          - generic [ref=e206]:
+            - generic [ref=e207]: US$142.73 ≈ ₹13,516
+            - generic [ref=e208]: US$121.32 ≈ ₹11,489
+      - link "Blossom Chocolate Box 10 Pieses Buy NA Online for specialGifts Blossom Chocolate Box 10 Pieses US$16.67 ≈ ₹1,578" [ref=e210] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/blossom-chocolate-box-10-pieses/kid/chocolates00ka00220
+        - img "Blossom Chocolate Box 10 Pieses Buy NA Online for specialGifts" [ref=e211]
+        - generic [ref=e212]:
+          - generic [ref=e213]: Blossom Chocolate Box 10 Pieses
+          - generic [ref=e216]: US$16.67 ≈ ₹1,578
+      - link "Best Seller Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch Buy NA Online for specialGifts 20% off Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch US$10.69 ≈ ₹1,012 US$8.55 ≈ ₹809" [ref=e218] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/cuddly-charm-brown-teddy-in-pr/kid/softtoy001200
+        - generic [ref=e219]: Best Seller
+        - img "Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch Buy NA Online for specialGifts" [ref=e220]
+        - generic [ref=e221]: 20% off
+        - generic [ref=e222]:
+          - generic [ref=e223]: Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch
+          - generic [ref=e226]:
+            - generic [ref=e227]: US$10.69 ≈ ₹1,012
+            - generic [ref=e228]: US$8.55 ≈ ₹809
+      - link "LASSANA WASILISSA Buy M D GUNASENA AND COMPANY (PVT) LTD Online for specialGifts LASSANA WASILISSA US$5.00 ≈ ₹473" [ref=e230] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/lassana-wasilissa/kid/book002357
+        - img "LASSANA WASILISSA Buy M D GUNASENA AND COMPANY (PVT) LTD Online for specialGifts" [ref=e231]
+        - generic [ref=e232]:
+          - generic [ref=e233]: LASSANA WASILISSA
+          - generic [ref=e236]: US$5.00 ≈ ₹473
+      - link "Multi Layer Rotating Kitchen Storage Rack Buy Social Mart Online for partnercentral Multi Layer Rotating Kitchen Storage Rack US$38.89 ≈ ₹3,682" [ref=e238] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/multi-layer-rotating-kitchen-s/kid/ef_pc_home0v18pod00315p
+        - img "Multi Layer Rotating Kitchen Storage Rack Buy Social Mart Online for partnercentral" [ref=e239]
+        - generic [ref=e240]:
+          - generic [ref=e241]: Multi Layer Rotating Kitchen Storage Rack
+          - generic [ref=e244]: US$38.89 ≈ ₹3,682
+      - link "Mutton Biriyani Family Sawan Buy NA Online for specialGifts Mutton Biriyani Family Sawan US$78.22 ≈ ₹7,407" [ref=e246] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/mutton-biriyani-family-sawan/kid/kingsburyf00107
+        - img "Mutton Biriyani Family Sawan Buy NA Online for specialGifts" [ref=e247]
+        - generic [ref=e248]:
+          - generic [ref=e249]: Mutton Biriyani Family Sawan
+          - generic [ref=e252]: US$78.22 ≈ ₹7,407
+      - link "Winsor 1227 Black Ladies Watch With Rose Gold Hands Buy WINSOR Online for partnercentral Winsor 1227 Black Ladies Watch With Rose Gold Hands US$41.81 ≈ ₹3,959" [ref=e254] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/winsor-1227-black-ladies-watch/kid/ef_pc_jewe0v2216p00114
+        - img "Winsor 1227 Black Ladies Watch With Rose Gold Hands Buy WINSOR Online for partnercentral" [ref=e255]
+        - generic [ref=e256]:
+          - generic [ref=e257]: Winsor 1227 Black Ladies Watch With Rose Gold Hands
+          - generic [ref=e260]: US$41.81 ≈ ₹3,959
+      - link "Candy coords Burgundy Buy JoeY Clothing Online for partnercentral 65.98% off Candy Coords Burgundy US$21.67 ≈ ₹2,052 US$7.37 ≈ ₹697" [ref=e262] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/candy-coords-burgundy/kid/ef_pc_clot0v160pod00551fdp
+        - img "Candy coords Burgundy Buy JoeY Clothing Online for partnercentral" [ref=e263]
+        - generic [ref=e264]: 65.98% off
+        - generic [ref=e265]:
+          - generic [ref=e266]: Candy Coords Burgundy
+          - generic [ref=e269]:
+            - generic [ref=e270]: US$21.67 ≈ ₹2,052
+            - generic [ref=e271]: US$7.37 ≈ ₹697
+      - link "Cetaphil Optimal Hydration Replenishing Lotion Buy Cetaphil Online for specialGifts Cetaphil Optimal Hydration Replenishing Lotion US$26.93 ≈ ₹2,550" [ref=e273] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/cetaphil-optimal-hydration-rep/kid/pharmacy00825
+        - img "Cetaphil Optimal Hydration Replenishing Lotion Buy Cetaphil Online for specialGifts" [ref=e274]
+        - generic [ref=e275]:
+          - generic [ref=e276]: Cetaphil Optimal Hydration Replenishing Lotion
+          - generic [ref=e279]: US$26.93 ≈ ₹2,550
+  - generic [ref=e280]:
+    - generic [ref=e281]:
+      - heading "New Gift Additions" [level=2] [ref=e282]
+      - link "Browse All Products" [ref=e283] [cursor=pointer]:
+        - /url: https://www.kapruka.com/online/newadditions
+        - text: Browse All Products
+        - img [ref=e284]
+    - generic [ref=e288]:
+      - link "Kky Batik Handmade Elegant Cotton Saree Buy ia-batik Online for partnercentral Kky Batik Handmade Elegant Cotton Saree US$20.74 ≈ ₹1,964" [ref=e290] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/kky-batik-handmade-elegant-cot/kid/ef_pc_clot0v4625p00064
+        - img "Kky Batik Handmade Elegant Cotton Saree Buy ia-batik Online for partnercentral" [ref=e291]
+        - generic [ref=e292]:
+          - generic [ref=e293]: Kky Batik Handmade Elegant Cotton Saree
+          - generic [ref=e296]: US$20.74 ≈ ₹1,964
+      - link "Dkny Be Tempted Donna Karan Perfume For Women 30ml Buy Timeless Scents Online for partnercentral Dkny Be Tempted Donna Karan Perfume For Women 30ml US$96.29 ≈ ₹9,118" [ref=e298] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/dkny-be-tempted-donna-karan-pe/kid/ef_pc_perf0v879p00188
+        - img "Dkny Be Tempted Donna Karan Perfume For Women 30ml Buy Timeless Scents Online for partnercentral" [ref=e299]
+        - generic [ref=e300]:
+          - generic [ref=e301]: Dkny Be Tempted Donna Karan Perfume For Women 30ml
+          - generic [ref=e304]: US$96.29 ≈ ₹9,118
+      - 'link "Sanford 55` 4K UHD Smart LED TV - SF9510LED (Two Year Warranty)+ Free Sanford 2200W Vacuum Cleaner SF881 Buy Sanford Online for specialGifts Sanford 55` 4K UHD Smart LED TV - SF9510LED (two Year Warranty)+ Free Sanford 2200W Vacuum Cleaner SF881 US$629.59 ≈ ₹59,622" [ref=e306] [cursor=pointer]':
+        - /url: https://www.kapruka.com/buyonline/sanford-55-4k-uhd-smart-led-tv/kid/elec00a6080
+        - 'img "Sanford 55` 4K UHD Smart LED TV - SF9510LED (Two Year Warranty)+ Free Sanford 2200W Vacuum Cleaner SF881 Buy Sanford Online for specialGifts" [ref=e307]'
+        - generic [ref=e308]:
+          - generic [ref=e309]: "Sanford 55` 4K UHD Smart LED TV - SF9510LED (two Year Warranty)+ Free Sanford 2200W Vacuum Cleaner SF881"
+          - generic [ref=e312]: US$629.59 ≈ ₹59,622
+      - link "Best Seller Queen Of My World Gift Set Buy NA Online for specialGifts 10% off Queen Of My World Gift Set US$45.80 ≈ ₹4,337 US$41.22 ≈ ₹3,903" [ref=e314] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/queen-of-my-world-gift-set/kid/combockfl22
+        - generic [ref=e315]: Best Seller
+        - img "Queen Of My World Gift Set Buy NA Online for specialGifts" [ref=e316]
+        - generic [ref=e317]: 10% off
+        - generic [ref=e318]:
+          - generic [ref=e319]: Queen Of My World Gift Set
+          - generic [ref=e322]:
+            - generic [ref=e323]: US$45.80 ≈ ₹4,337
+            - generic [ref=e324]: US$41.22 ≈ ₹3,903
+      - link "Best Seller Garfield Plush Soft Toy - 16 Inches Buy NA Online for specialGifts 10% off Garfield Plush Soft Toy - 16 Inches US$9.26 ≈ ₹876 US$8.33 ≈ ₹788" [ref=e326] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/garfield-plush-soft-toy-16-inc/kid/softtoy001201
+        - generic [ref=e327]: Best Seller
+        - img "Garfield Plush Soft Toy - 16 Inches Buy NA Online for specialGifts" [ref=e328]
+        - generic [ref=e329]: 10% off
+        - generic [ref=e330]:
+          - generic [ref=e331]: Garfield Plush Soft Toy - 16 Inches
+          - generic [ref=e334]:
+            - generic [ref=e335]: US$9.26 ≈ ₹876
+            - generic [ref=e336]: US$8.33 ≈ ₹788
+      - link "2 Tier Over The Sink Dish Drying Rack Buy Social Mart Online for partnercentral 2 Tier Over The Sink Dish Drying Rack US$22.97 ≈ ₹2,175" [ref=e338] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/2-tier-over-the-sink-dish-dryi/kid/ef_pc_home0v18pod00260p
+        - img "2 Tier Over The Sink Dish Drying Rack Buy Social Mart Online for partnercentral" [ref=e339]
+        - generic [ref=e340]:
+          - generic [ref=e341]: 2 Tier Over The Sink Dish Drying Rack
+          - generic [ref=e344]: US$22.97 ≈ ₹2,175
+      - link "GIORDANO ANALOG WATCH FOR MEN GD 1193 99 Buy NA Online for specialGifts GIORDANO ANALOG WATCH FOR MEN GD 1193 99 US$91.38 ≈ ₹8,653" [ref=e346] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/giordano-analog-watch-for-men-/kid/jewelleryw001378
+        - img "GIORDANO ANALOG WATCH FOR MEN GD 1193 99 Buy NA Online for specialGifts" [ref=e347]
+        - generic [ref=e348]:
+          - generic [ref=e349]: GIORDANO ANALOG WATCH FOR MEN GD 1193 99
+          - generic [ref=e352]: US$91.38 ≈ ₹8,653
+      - link "Portable Insulated Lunch Bag Buy Social Mart Online for partnercentral Portable Insulated Lunch Bag US$2.96 ≈ ₹280" [ref=e354] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/portable-insulated-lunch-bag/kid/ef_pc_fashion0v18pod00109p
+        - img "Portable Insulated Lunch Bag Buy Social Mart Online for partnercentral" [ref=e355]
+        - generic [ref=e356]:
+          - generic [ref=e357]: Portable Insulated Lunch Bag
+          - generic [ref=e360]: US$2.96 ≈ ₹280
+      - link "Toyota Premium Car Headrest Pillow And Seat Belt Cushion Set Buy Social Mart Online for partnercentral Toyota Premium Car Headrest Pillow And Seat Belt Cushion Set US$7.96 ≈ ₹753" [ref=e362] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/toyota-premium-car-headrest-pi/kid/ef_pc_auto0v18pod00041p
+        - img "Toyota Premium Car Headrest Pillow And Seat Belt Cushion Set Buy Social Mart Online for partnercentral" [ref=e363]
+        - generic [ref=e364]:
+          - generic [ref=e365]: Toyota Premium Car Headrest Pillow And Seat Belt Cushion Set
+          - generic [ref=e368]: US$7.96 ≈ ₹753
+      - link "SPA Ceylon Wellness Set For Men Buy SPA Ceylon Online for specialGifts SPA Ceylon Wellness Set For Men US$44.07 ≈ ₹4,173" [ref=e370] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/spa-ceylon-wellness-set-for-men/kid/cosmetics001695
+        - img "SPA Ceylon Wellness Set For Men Buy SPA Ceylon Online for specialGifts" [ref=e371]
+        - generic [ref=e372]:
+          - generic [ref=e373]: SPA Ceylon Wellness Set For Men
+          - generic [ref=e376]: US$44.07 ≈ ₹4,173
+      - link "Elegant Dual Strap Ladies Shoulder Bag Buy Social Mart Online for partnercentral Elegant Dual Strap Ladies Shoulder Bag US$22.78 ≈ ₹2,157" [ref=e378] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/elegant-dual-strap-ladies-shou/kid/ef_pc_fashion0v18pod00135p
+        - img "Elegant Dual Strap Ladies Shoulder Bag Buy Social Mart Online for partnercentral" [ref=e379]
+        - generic [ref=e380]:
+          - generic [ref=e381]: Elegant Dual Strap Ladies Shoulder Bag
+          - generic [ref=e384]: US$22.78 ≈ ₹2,157
+      - link "Galadari Nasi Goreng Sawan - 4 Pax Buy Galadari Online for specialGifts Galadari Nasi Goreng Sawan - 4 Pax US$51.85 ≈ ₹4,910" [ref=e386] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/galadari-nasi-goreng-sawan-4-p/kid/galadarif00120
+        - img "Galadari Nasi Goreng Sawan - 4 Pax Buy Galadari Online for specialGifts" [ref=e387]
+        - generic [ref=e388]:
+          - generic [ref=e389]: Galadari Nasi Goreng Sawan - 4 Pax
+          - generic [ref=e392]: US$51.85 ≈ ₹4,910
+      - link "Best Seller 5-in-1 Wireless Charging Color Speaker for Mobile Phones, Smartwatches, and Wireless Earbuds Buy NA Online for specialGifts 5-in-1 Wireless Charging Color Speaker For Mobile Phones, Smartwatches, And Wireless Earbuds US$22.15 ≈ ₹2,097" [ref=e394] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/5-in-1-wireless-charging-color/kid/elec00a6032
+        - generic [ref=e395]: Best Seller
+        - img "5-in-1 Wireless Charging Color Speaker for Mobile Phones, Smartwatches, and Wireless Earbuds Buy NA Online for specialGifts" [ref=e396]
+        - generic [ref=e397]:
+          - generic [ref=e398]: 5-in-1 Wireless Charging Color Speaker For Mobile Phones, Smartwatches, And Wireless Earbuds
+          - generic [ref=e401]: US$22.15 ≈ ₹2,097
+      - link "Ritzbury Roccoa Dubai Style Chocolate Kunafa Pistachio 100g Buy NA Online for specialGifts Ritzbury Roccoa Dubai Style Chocolate Kunafa Pistachio 100g US$4.08 ≈ ₹386" [ref=e403] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/ritzbury-roccoa-dubai-style-ch/kid/chocolates002003
+        - img "Ritzbury Roccoa Dubai Style Chocolate Kunafa Pistachio 100g Buy NA Online for specialGifts" [ref=e404]
+        - generic [ref=e405]:
+          - generic [ref=e406]: Ritzbury Roccoa Dubai Style Chocolate Kunafa Pistachio 100g
+          - generic [ref=e409]: US$4.08 ≈ ₹386
+  - generic [ref=e410]:
+    - generic [ref=e411]:
+      - heading "Gifts to Sri Lanka - Best Sellers" [level=2] [ref=e412]
+      - link "Browse All Products" [ref=e413] [cursor=pointer]:
+        - /url: https://www.kapruka.com/online/bestsellers
+        - text: Browse All Products
+        - img [ref=e414]
+    - generic [ref=e418]:
+      - link "3 Door 6 Layer Diy Shoe Rack Buy Social Mart Online for partnercentral 3 Door 6 Layer Diy Shoe Rack US$22.59 ≈ ₹2,139" [ref=e420] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/3-door-6-layer-diy-shoe-rack/kid/ef_pc_home0v18pod00496p
+        - img "3 Door 6 Layer Diy Shoe Rack Buy Social Mart Online for partnercentral" [ref=e421]
+        - generic [ref=e422]:
+          - generic [ref=e423]: 3 Door 6 Layer Diy Shoe Rack
+          - generic [ref=e426]: US$22.59 ≈ ₹2,139
+      - link "Greenlife Rice Cooker Buy Social Mart Online for partnercentral Greenlife Rice Cooker US$34.07 ≈ ₹3,226" [ref=e428] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/greenlife-rice-cooker/kid/ef_pc_elec0v18pod00363p
+        - img "Greenlife Rice Cooker Buy Social Mart Online for partnercentral" [ref=e429]
+        - generic [ref=e430]:
+          - generic [ref=e431]: Greenlife Rice Cooker
+          - generic [ref=e434]: US$34.07 ≈ ₹3,226
+      - link "Geepas Ggs9695 1800w Garment Steamer Buy Dealsmart Online for partnercentral Geepas Ggs9695 1800w Garment Steamer US$121.95 ≈ ₹11,548" [ref=e436] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/geepas-ggs9695-1800w-garment-s/kid/ef_pc_elec0v2158pod00356p
+        - img "Geepas Ggs9695 1800w Garment Steamer Buy Dealsmart Online for partnercentral" [ref=e437]
+        - generic [ref=e438]:
+          - generic [ref=e439]: Geepas Ggs9695 1800w Garment Steamer
+          - generic [ref=e442]: US$121.95 ≈ ₹11,548
+      - link "Giant Teddy Bear Holding Heart - 25 Inches Buy NA Online for specialGifts Giant Teddy Bear Holding Heart - 25 Inches US$21.48 ≈ ₹2,034" [ref=e444] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/giant-teddy-bear-holding-heart/kid/softtoy001195
+        - img "Giant Teddy Bear Holding Heart - 25 Inches Buy NA Online for specialGifts" [ref=e445]
+        - generic [ref=e446]:
+          - generic [ref=e447]: Giant Teddy Bear Holding Heart - 25 Inches
+          - generic [ref=e450]: US$21.48 ≈ ₹2,034
+      - link "The One And Only Gift Set For Him Buy Social Mart Online for partnercentral The One And Only Gift Set For Him US$41.85 ≈ ₹3,963" [ref=e452] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/the-one-and-only-gift-set-for-/kid/ef_pc_gift0v18pod00003p
+        - img "The One And Only Gift Set For Him Buy Social Mart Online for partnercentral" [ref=e453]
+        - generic [ref=e454]:
+          - generic [ref=e455]: The One And Only Gift Set For Him
+          - generic [ref=e458]: US$41.85 ≈ ₹3,963
+      - link "Kandy Myst By Cinnamon Rose Blanc Online for cakes Kandy Myst By Cinnamon Rose Blanc US$35.93 ≈ ₹3,402" [ref=e460] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/kandy-myst-by-cinnamon-rose-bl/kid/cakekmc0094
+        - img "Kandy Myst By Cinnamon Rose Blanc Online for cakes" [ref=e461]
+        - generic [ref=e462]:
+          - generic [ref=e463]: Kandy Myst By Cinnamon Rose Blanc
+          - generic [ref=e466]: US$35.93 ≈ ₹3,402
+      - link "Pg Martin Antler Office Bag Buy PGM Online for partnercentral Pg Martin Antler Office Bag US$70.35 ≈ ₹6,662 Sold Out" [ref=e468] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/pg-martin-antler-office-bag/kid/ef_pc_fashion0v207pod00186p
+        - img "Pg Martin Antler Office Bag Buy PGM Online for partnercentral" [ref=e469]
+        - generic [ref=e470]:
+          - generic [ref=e471]: Pg Martin Antler Office Bag
+          - generic [ref=e472]:
+            - generic [ref=e474]: US$70.35 ≈ ₹6,662
+            - generic [ref=e475]: Sold Out
+      - link "Stylish Thermo Travel Cup 750ml Buy Social Mart Online for partnercentral Stylish Thermo Travel Cup 750ml US$10.93 ≈ ₹1,035" [ref=e477] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/stylish-thermo-travel-cup-750ml/kid/ef_pc_spor0v18pod00070p
+        - img "Stylish Thermo Travel Cup 750ml Buy Social Mart Online for partnercentral" [ref=e478]
+        - generic [ref=e479]:
+          - generic [ref=e480]: Stylish Thermo Travel Cup 750ml
+          - generic [ref=e483]: US$10.93 ≈ ₹1,035
+      - link "Mini Sewing Machine Sm 202a Buy Social Mart Online for partnercentral Mini Sewing Machine Sm 202a US$8.81 ≈ ₹834" [ref=e485] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/mini-sewing-machine-sm-202a/kid/ef_pc_elec0v18pod00417p
+        - img "Mini Sewing Machine Sm 202a Buy Social Mart Online for partnercentral" [ref=e486]
+        - generic [ref=e487]:
+          - generic [ref=e488]: Mini Sewing Machine Sm 202a
+          - generic [ref=e491]: US$8.81 ≈ ₹834
+      - link "Turbo Train And Stunt Adventure Pack Buy NA Online for specialGifts Turbo Train And Stunt Adventure Pack US$42.59 ≈ ₹4,033" [ref=e493] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/turbo-train-and-stunt-adventur/kid/kidstoy0z1673
+        - img "Turbo Train And Stunt Adventure Pack Buy NA Online for specialGifts" [ref=e494]
+        - generic [ref=e495]:
+          - generic [ref=e496]: Turbo Train And Stunt Adventure Pack
+          - generic [ref=e499]: US$42.59 ≈ ₹4,033
+      - link "2 Tier Over The Sink Dish Drying Rack Buy Social Mart Online for partnercentral 2 Tier Over The Sink Dish Drying Rack US$22.97 ≈ ₹2,175" [ref=e501] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/2-tier-over-the-sink-dish-dryi/kid/ef_pc_home0v18pod00260p
+        - img "2 Tier Over The Sink Dish Drying Rack Buy Social Mart Online for partnercentral" [ref=e502]
+        - generic [ref=e503]:
+          - generic [ref=e504]: 2 Tier Over The Sink Dish Drying Rack
+          - generic [ref=e507]: US$22.97 ≈ ₹2,175
+      - link "Sinhala Horoscope Reading To Discover Your Kendare And Life Path Buy purple star astrology by thilangani herath Online for partnercentral Sinhala Horoscope Reading To Discover Your Kendare And Life Path US$21.81 ≈ ₹2,065" [ref=e509] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyservice/sinhala-horoscope-reading-to-d/kid/ef_pc_serv0v3425p00008
+        - img "Sinhala Horoscope Reading To Discover Your Kendare And Life Path Buy purple star astrology by thilangani herath Online for partnercentral" [ref=e510]
+        - generic [ref=e511]:
+          - generic [ref=e512]: Sinhala Horoscope Reading To Discover Your Kendare And Life Path
+          - generic [ref=e515]: US$21.81 ≈ ₹2,065
+      - link "Spa Ceylon SeaVeda - Uplifting Discovery Set Buy SPA Ceylon Online for specialGifts Spa Ceylon Seaveda - Uplifting Discovery Set US$22.97 ≈ ₹2,175 Sold Out" [ref=e517] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/spa-ceylon-seaveda-uplifting-d/kid/cosmetics001729
+        - img "Spa Ceylon SeaVeda - Uplifting Discovery Set Buy SPA Ceylon Online for specialGifts" [ref=e518]
+        - generic [ref=e519]:
+          - generic [ref=e520]: Spa Ceylon Seaveda - Uplifting Discovery Set
+          - generic [ref=e521]:
+            - generic [ref=e523]: US$22.97 ≈ ₹2,175
+            - generic [ref=e524]: Sold Out
+      - link "Neutral Beige Small Classic Metallic Edge City Handbag Buy Social Mart Online for partnercentral Neutral Beige Small Classic Metallic Edge City Handbag US$42.59 ≈ ₹4,033" [ref=e526] [cursor=pointer]:
+        - /url: https://www.kapruka.com/buyonline/neutral-beige-small-classic-me/kid/ef_pc_fashion0v18pod00114p
+        - img "Neutral Beige Small Classic Metallic Edge City Handbag Buy Social Mart Online for partnercentral" [ref=e527]
+        - generic [ref=e528]:
+          - generic [ref=e529]: Neutral Beige Small Classic Metallic Edge City Handbag
+          - generic [ref=e532]: US$42.59 ≈ ₹4,033
+  - generic [ref=e533]:
+    - heading "Sri Lanka's Widest Range of Online Delivery, From Everyday Essentials to Special Gifts" [level=1] [ref=e534]
+    - paragraph [ref=e535]:
+      - text: Kapruka is Sri Lanka's largest and most trusted online shopping and delivery destination, publicly listed on the Colombo Stock Exchange and serving customers since 2002. Thousands of partner sellers across the country sell on Kapruka, making it easy to buy and send gifts to Sri Lanka or shop online for fresh groceries, flowers, cakes, chocolates, electronics, and curated gift hampers with same day delivery options. Over 1.2 million Sri Lankan expatriates around the world already use Kapruka to send gifts and essentials home to their loved ones. With secure payments, real-time order tracking, and reliable island-wide delivery, Kapruka is the trusted choice for online shopping in Sri Lanka.
+      - link "Read more about us" [ref=e536] [cursor=pointer]:
+        - /url: https://www.kapruka.com/contactUs/about.html
+  - heading "Popular Categories" [level=2] [ref=e538]
+  - generic [ref=e540]:
+    - link "Say it with Flowers ! Flower Shop Flowers" [ref=e541] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/flowers
+      - generic [ref=e542]:
+        - generic [ref=e543]: Say it with Flowers !
+        - heading "Flower Shop" [level=3] [ref=e544]
+      - img "Flowers"
+    - link "Pure Bliss in Every Bite ! Chocolates Chocolates" [ref=e545] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/chocolates
+      - generic [ref=e546]:
+        - generic [ref=e547]: Pure Bliss in Every Bite !
+        - heading "Chocolates" [level=3] [ref=e548]
+      - img "Chocolates"
+    - link "Beauty Begins Here ! Cosmetics Cosmetics" [ref=e549] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/cosmetics
+      - generic [ref=e550]:
+        - generic [ref=e551]: Beauty Begins Here !
+        - heading "Cosmetics" [level=3] [ref=e552]
+      - img "Cosmetics"
+    - link "Good Food, Great Mood ! Food / Restaurant Food" [ref=e553] [cursor=pointer]:
+      - /url: https://www.kapruka.com/shops/specialGifts/food_home_page.jsp
+      - generic [ref=e554]:
+        - generic [ref=e555]: Good Food, Great Mood !
+        - heading "Food / Restaurant" [level=3] [ref=e556]
+      - img "Food"
+    - link "Sparkle with Every Step ! Jewellery Jewelry" [ref=e557] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/jewellery
+      - generic [ref=e558]:
+        - generic [ref=e559]: Sparkle with Every Step !
+        - heading "Jewellery" [level=3] [ref=e560]
+      - img "Jewelry"
+    - link "For the Love of Cake ! Cakes Cakes" [ref=e561] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/cakes
+      - generic [ref=e562]:
+        - generic [ref=e563]: For the Love of Cake !
+        - heading "Cakes" [level=3] [ref=e564]
+      - img "Cakes"
+  - heading "Your Suggestions" [level=2] [ref=e566]
+  - generic [ref=e568]:
+    - generic [ref=e569]:
+      - img "Kapruka Online Shopping in Sri Lanka"
+    - generic [ref=e571]:
+      - generic [ref=e573]:
+        - link "Blush Romance Dipped Strawberries 10 Pieces at Kapruka Online Blush Romance Dipped Strawbe.. US$ 20.20 (₹ 1912)" [ref=e575] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/blush-romance-dipped-strawberr/kid/chocolates00ka00213
+          - img "Blush Romance Dipped Strawberries 10 Pieces at Kapruka Online" [ref=e576]
+          - generic [ref=e577]:
+            - paragraph
+            - generic [ref=e578]:
+              - generic [ref=e579]: Blush Romance Dipped Strawbe..
+              - strong [ref=e580]:
+                - generic [ref=e581]: US$ 20.20
+                - generic [ref=e582]: (₹ 1912)
+            - paragraph
+        - link "Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch at Kapruka Online Cuddly Charm Brown Teddy In .. US$ 10.69 (₹ 1012)" [ref=e584] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/cuddly-charm-brown-teddy-in-pr/kid/softtoy001200
+          - img "Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch at Kapruka Online" [ref=e585]
+          - generic [ref=e586]:
+            - paragraph
+            - generic [ref=e587]:
+              - generic [ref=e588]: Cuddly Charm Brown Teddy In ..
+              - strong [ref=e589]:
+                - generic [ref=e590]: US$ 10.69
+                - generic [ref=e591]: (₹ 1012)
+            - paragraph
+        - link "Wicker Basket Girl Planter With Bunch Of Cactus Plants at Kapruka Online Wicker Basket Girl Planter W.. US$ 12.41 (₹ 1175)" [ref=e593] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/wicker-basket-girl-planter-wit/kid/ef_pc_flow0v2383p00037
+          - img "Wicker Basket Girl Planter With Bunch Of Cactus Plants at Kapruka Online" [ref=e594]
+          - generic [ref=e595]:
+            - paragraph
+            - generic [ref=e596]:
+              - generic [ref=e597]: Wicker Basket Girl Planter W..
+              - strong [ref=e598]:
+                - generic [ref=e599]: US$ 12.41
+                - generic [ref=e600]: (₹ 1175)
+            - paragraph
+        - link "Aussie Supps Fish Oil 1000mg 30 capsules supports heart health at Kapruka Online Aussie Supps Fish Oil 1000mg.. US$ 13.53 (₹ 1281)" [ref=e602] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/aussie-supps-fish-oil-1000mg-3/kid/pharmacy00653
+          - img "Aussie Supps Fish Oil 1000mg 30 capsules supports heart health at Kapruka Online" [ref=e603]
+          - generic [ref=e604]:
+            - paragraph
+            - generic [ref=e605]:
+              - generic [ref=e606]: Aussie Supps Fish Oil 1000mg..
+              - strong [ref=e607]:
+                - generic [ref=e608]: US$ 13.53
+                - generic [ref=e609]: (₹ 1281)
+            - paragraph
+        - link "Queen Of My World Gift Set at Kapruka Online Queen Of My World Gift Set US$ 45.80 (₹ 4337)" [ref=e611] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/queen-of-my-world-gift-set/kid/combockfl22
+          - img "Queen Of My World Gift Set at Kapruka Online" [ref=e612]
+          - generic [ref=e613]:
+            - paragraph
+            - generic [ref=e614]:
+              - generic [ref=e615]: Queen Of My World Gift Set
+              - strong [ref=e616]:
+                - generic [ref=e617]: US$ 45.80
+                - generic [ref=e618]: (₹ 4337)
+            - paragraph
+        - link "Bears Ferrero - Teddy Chocolate Luxury Bouquet at Kapruka Online Bears Ferrero - Teddy Choc.. US$ 23.00 (₹ 2178)" [ref=e620] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/bears-ferrero-teddy-chocolate-/kid/combochg2010
+          - img "Bears Ferrero - Teddy Chocolate Luxury Bouquet at Kapruka Online" [ref=e621]
+          - generic [ref=e622]:
+            - paragraph
+            - generic [ref=e623]:
+              - generic [ref=e624]: Bears Ferrero - Teddy Choc..
+              - strong [ref=e625]:
+                - generic [ref=e626]: US$ 23.00
+                - generic [ref=e627]: (₹ 2178)
+            - paragraph
+        - link "Blush Romance Dipped Strawberries 10 Pieces at Kapruka Online Blush Romance Dipped Strawbe.. US$ 20.20 (₹ 1912)" [ref=e629] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/blush-romance-dipped-strawberr/kid/chocolates00ka00213
+          - img "Blush Romance Dipped Strawberries 10 Pieces at Kapruka Online" [ref=e630]
+          - generic [ref=e631]:
+            - paragraph
+            - generic [ref=e632]:
+              - generic [ref=e633]: Blush Romance Dipped Strawbe..
+              - strong [ref=e634]:
+                - generic [ref=e635]: US$ 20.20
+                - generic [ref=e636]: (₹ 1912)
+            - paragraph
+        - link "Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch at Kapruka Online Cuddly Charm Brown Teddy In .. US$ 10.69 (₹ 1012)" [ref=e638] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/cuddly-charm-brown-teddy-in-pr/kid/softtoy001200
+          - img "Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch at Kapruka Online" [ref=e639]
+          - generic [ref=e640]:
+            - paragraph
+            - generic [ref=e641]:
+              - generic [ref=e642]: Cuddly Charm Brown Teddy In ..
+              - strong [ref=e643]:
+                - generic [ref=e644]: US$ 10.69
+                - generic [ref=e645]: (₹ 1012)
+            - paragraph
+        - link "Wicker Basket Girl Planter With Bunch Of Cactus Plants at Kapruka Online Wicker Basket Girl Planter W.. US$ 12.41 (₹ 1175)" [ref=e647] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/wicker-basket-girl-planter-wit/kid/ef_pc_flow0v2383p00037
+          - img "Wicker Basket Girl Planter With Bunch Of Cactus Plants at Kapruka Online" [ref=e648]
+          - generic [ref=e649]:
+            - paragraph
+            - generic [ref=e650]:
+              - generic [ref=e651]: Wicker Basket Girl Planter W..
+              - strong [ref=e652]:
+                - generic [ref=e653]: US$ 12.41
+                - generic [ref=e654]: (₹ 1175)
+            - paragraph
+        - link "Aussie Supps Fish Oil 1000mg 30 capsules supports heart health at Kapruka Online Aussie Supps Fish Oil 1000mg.. US$ 13.53 (₹ 1281)" [ref=e656] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/aussie-supps-fish-oil-1000mg-3/kid/pharmacy00653
+          - img "Aussie Supps Fish Oil 1000mg 30 capsules supports heart health at Kapruka Online" [ref=e657]
+          - generic [ref=e658]:
+            - paragraph
+            - generic [ref=e659]:
+              - generic [ref=e660]: Aussie Supps Fish Oil 1000mg..
+              - strong [ref=e661]:
+                - generic [ref=e662]: US$ 13.53
+                - generic [ref=e663]: (₹ 1281)
+            - paragraph
+        - link "Queen Of My World Gift Set at Kapruka Online Queen Of My World Gift Set US$ 45.80 (₹ 4337)" [ref=e665] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/queen-of-my-world-gift-set/kid/combockfl22
+          - img "Queen Of My World Gift Set at Kapruka Online" [ref=e666]
+          - generic [ref=e667]:
+            - paragraph
+            - generic [ref=e668]:
+              - generic [ref=e669]: Queen Of My World Gift Set
+              - strong [ref=e670]:
+                - generic [ref=e671]: US$ 45.80
+                - generic [ref=e672]: (₹ 4337)
+            - paragraph
+        - link "Bears Ferrero - Teddy Chocolate Luxury Bouquet at Kapruka Online Bears Ferrero - Teddy Choc.. US$ 23.00 (₹ 2178)" [ref=e674] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/bears-ferrero-teddy-chocolate-/kid/combochg2010
+          - img "Bears Ferrero - Teddy Chocolate Luxury Bouquet at Kapruka Online" [ref=e675]
+          - generic [ref=e676]:
+            - paragraph
+            - generic [ref=e677]:
+              - generic [ref=e678]: Bears Ferrero - Teddy Choc..
+              - strong [ref=e679]:
+                - generic [ref=e680]: US$ 23.00
+                - generic [ref=e681]: (₹ 2178)
+            - paragraph
+        - link "Blush Romance Dipped Strawberries 10 Pieces at Kapruka Online Blush Romance Dipped Strawbe.. US$ 20.20 (₹ 1912)" [ref=e683] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/blush-romance-dipped-strawberr/kid/chocolates00ka00213
+          - img "Blush Romance Dipped Strawberries 10 Pieces at Kapruka Online" [ref=e684]
+          - generic [ref=e685]:
+            - paragraph
+            - generic [ref=e686]:
+              - generic [ref=e687]: Blush Romance Dipped Strawbe..
+              - strong [ref=e688]:
+                - generic [ref=e689]: US$ 20.20
+                - generic [ref=e690]: (₹ 1912)
+            - paragraph
+        - link "Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch at Kapruka Online Cuddly Charm Brown Teddy In .. US$ 10.69 (₹ 1012)" [ref=e692] [cursor=pointer]:
+          - /url: https://www.kapruka.com/buyonline/cuddly-charm-brown-teddy-in-pr/kid/softtoy001200
+          - img "Cuddly Charm Brown Teddy In Pretty Frock - 8 Inch at Kapruka Online" [ref=e693]
+          - generic [ref=e694]:
+            - paragraph
+            - generic [ref=e695]:
+              - generic [ref=e696]: Cuddly Charm Brown Teddy In ..
+              - strong [ref=e697]:
+                - generic [ref=e698]: US$ 10.69
+                - generic [ref=e699]: (₹ 1012)
+            - paragraph
+      - generic:
+        - button "Previous" [ref=e700] [cursor=pointer]: ‹
+        - button "Next" [ref=e701] [cursor=pointer]: ›
+      - generic [ref=e702]:
+        - button
+        - button
+  - heading "Also At Kapruka" [level=2] [ref=e704]
+  - generic [ref=e705]:
+    - link "Reload Mobile Phones" [ref=e706] [cursor=pointer]:
+      - /url: https://www.kapruka.com/Sri_Lanka/mobile_reloads/index.jsp
+      - img [ref=e707]
+      - generic [ref=e709]: Reload Mobile Phones
+    - link "International Gift Delivery" [ref=e710] [cursor=pointer]:
+      - /url: https://www.kapruka.com/international_gifts/index.jsp
+      - img [ref=e711]
+      - generic [ref=e713]: International Gift Delivery
+    - link "Real Estate For Sale in Sri Lanka" [ref=e714] [cursor=pointer]:
+      - /url: https://www.kapruka.com/realestate
+      - img [ref=e715]
+      - generic [ref=e732]: Real Estate For Sale in Sri Lanka
+    - link "Horoscope Reading Horoscope Reading" [ref=e733] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/services/price/horoscope_reading
+      - img "Horoscope Reading" [ref=e734]
+      - generic [ref=e735]: Horoscope Reading
+    - link "Astrology Service" [ref=e736] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/services/price/horoscope_reading
+      - img [ref=e737]
+      - generic [ref=e746]: Astrology Service
+    - link "Made in Sri Lanka" [ref=e747] [cursor=pointer]:
+      - /url: https://www.kapruka.com/online/exports
+      - img [ref=e748]
+      - generic [ref=e753]: Made in Sri Lanka
+  - link "SELL WITH KAPRUKA AND GROW YOUR BUSINESS partnercentral.kapruka.com Kapruka Partner Central" [ref=e754] [cursor=pointer]:
+    - /url: https://partnercentral.kapruka.com/#/auth/login
+    - generic [ref=e756]:
+      - generic [ref=e757]:
+        - heading "SELL WITH KAPRUKA AND GROW YOUR BUSINESS" [level=2] [ref=e758]
+        - generic [ref=e759]: partnercentral.kapruka.com
+      - img "Kapruka Partner Central" [ref=e761]
+  - generic [ref=e763]:
+    - generic [ref=e764]:
+      - img [ref=e765]
+      - generic [ref=e770]:
+        - text: Faster Delivery
+        - generic [ref=e771]: Delivery in 24/H
+    - generic [ref=e772]:
+      - img [ref=e773]
+      - generic [ref=e776]:
+        - text: 24 Hours Return
+        - generic [ref=e777]: 100% money-back gurantee
+    - generic [ref=e778]:
+      - img [ref=e779]
+      - img [ref=e780]
+      - generic [ref=e782]:
+        - text: Secure Payment
+        - generic [ref=e783]: Your Money is Safe
+    - link "Support 24/7 Live contact/ Message" [ref=e784] [cursor=pointer]:
+      - /url: https://www.kapruka.com/contactUs/officeLocations.jsp
+      - img [ref=e785]
+      - generic [ref=e787]:
+        - text: Support 24/7
+        - generic [ref=e788]: Live contact/ Message
+  - contentinfo [ref=e790]:
+    - generic [ref=e791]:
+      - heading "JOIN THE HAPPY CROWD" [level=4] [ref=e792]
+      - paragraph [ref=e793]: Get New Arrivals and Exclusive Offers in Your Inbox
+      - link "Sri Lankan Largest online Shopping Join Our Whatsapp Channel" [ref=e795] [cursor=pointer]:
+        - /url: https://whatsapp.com/channel/0029VaqxVS23AzNPsQusIh3e
+        - img "Sri Lankan Largest online Shopping" [ref=e797]
+        - generic [ref=e798]: Join Our Whatsapp Channel
+    - generic [ref=e799]:
+      - generic [ref=e801]:
+        - generic [ref=e802]: "SL:"
+        - generic [ref=e803]:
+          - text: 147 Old Kottawa Road, Nugegoda 10250, Sri Lanka
+          - paragraph [ref=e804]:
+            - text: "24/7 Hotline:"
+            - link "+94117551111" [ref=e805] [cursor=pointer]:
+              - /url: tel:+94117551111
+          - text: "email:"
+          - link "colombo.office@kapruka.com" [ref=e806] [cursor=pointer]:
+            - /url: https://www.kapruka.com/contactUs/onlineHelpForm.jsp
+          - link "whatsapp support in kapruka" [ref=e807] [cursor=pointer]:
+            - /url: https://wa.me/94711222002
+            - img "whatsapp support in kapruka" [ref=e808]
+          - text: "Whatsapp Support:"
+          - link "+94711222002" [ref=e809] [cursor=pointer]:
+            - /url: https://wa.me/94711222002
+      - generic [ref=e811]:
+        - generic [ref=e812]: "USA:"
+        - generic [ref=e813]:
+          - text: 4364 Cranwood Parkway,
+          - text: Warrensville Heights,OH,44128,
+          - text: USA
+          - text: "(Phone: +1-888-502-5244)"
+          - text: "email:"
+          - link "lexingtonky.office@kapruka.com" [ref=e814] [cursor=pointer]:
+            - /url: https://www.kapruka.com/contactUs/onlineHelpForm.jsp
+      - generic [ref=e816]:
+        - generic [ref=e817]: "UK:"
+        - generic [ref=e818]:
+          - text: 145-157 St John Street, London
+          - text: EC1V 4PY,
+          - text: United Kingdom
+          - text: "(Phone: +44-203-769-0961)"
+          - text: "email:"
+          - link "london.office@kapruka.com" [ref=e819] [cursor=pointer]:
+            - /url: https://www.kapruka.com/contactUs/onlineHelpForm.jsp
+      - generic [ref=e821]:
+        - generic [ref=e822]: "AUS:"
+        - generic [ref=e823]:
+          - text: 440 Collins St
+          - text: Level 9,#331,
+          - text: Melbourne VIC 3000
+          - text: "(Phone: +61-391-112-322)"
+          - text: "email:"
+          - link "melbourne.office@kapruka.com" [ref=e824] [cursor=pointer]:
+            - /url: https://www.kapruka.com/contactUs/onlineHelpForm.jsp
+    - generic [ref=e825]:
+      - link "Sell With Kapruka" [ref=e827] [cursor=pointer]:
+        - /url: "https://partnercentral.kapruka.com/ "
+        - img "Sell With Kapruka" [ref=e828]
+      - generic [ref=e829]:
+        - text: Download
+        - link "Kapruka App" [ref=e830] [cursor=pointer]:
+          - /url: https://www.kapruka.com/contactUs/downloadapp.jsp
+      - link "kapruka online app" [ref=e831] [cursor=pointer]:
+        - /url: https://apps.apple.com/us/app/kapruka/id1367410203
+        - img "kapruka online app" [ref=e832]
+      - link "kapruka online app" [ref=e833] [cursor=pointer]:
+        - /url: https://play.google.com/store/apps/details?id=com.kapruka.kaprukamobile
+        - img "kapruka online app" [ref=e834]
+    - paragraph [ref=e835]:
+      - link "Read About Kapruka" [ref=e836] [cursor=pointer]:
+        - /url: https://www.kapruka.com/contactUs/about.html
+      - text: "|"
+      - link "Reviews" [ref=e837] [cursor=pointer]:
+        - /url: https://www.kapruka.com/contactUs/kapruka_reviews.jsp
+      - text: "|"
+      - link "Refund & Returns" [ref=e838] [cursor=pointer]:
+        - /url: https://www.kapruka.com/shop/returns-refunds-and-other-policies-of-kapruka
+      - text: "|"
+      - link "Careers" [ref=e839] [cursor=pointer]:
+        - /url: https://blog.kapruka.com/kapruka_careers
+      - text: "|"
+      - link "FAQs" [ref=e840] [cursor=pointer]:
+        - /url: https://www.kapruka.com/shop/faq
+    - paragraph [ref=e841]:
+      - link "Lanka Copyright":
+        - /url: https://kapruka.com/sitemap.xml
+      - text: Kapruka.com Online Shopping for
+      - link "Sri Lankans" [ref=e842] [cursor=pointer]:
+        - /url: https://en.wikipedia.org/wiki/Sri_Lanka
+      - text: around the world.
+    - generic [ref=e844]:
+      - link "Facebook" [ref=e845] [cursor=pointer]:
+        - /url: https://www.facebook.com/kaprukafans
+        - img "Facebook" [ref=e846]
+      - link "Twitter" [ref=e847] [cursor=pointer]:
+        - /url: https://twitter.com/kapruka
+        - img "Twitter" [ref=e848]
+      - link "Instagram" [ref=e849] [cursor=pointer]:
+        - /url: https://www.instagram.com/kapruka
+        - img "Instagram" [ref=e850]
+      - link "LinkedIn" [ref=e851] [cursor=pointer]:
+        - /url: https://www.linkedin.com/company/kapruka-com
+        - img "LinkedIn" [ref=e852]
+      - link "YouTube" [ref=e853] [cursor=pointer]:
+        - /url: https://www.youtube.com/@kaprukatube
+        - img "YouTube" [ref=e854]

@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="8.416018">
+<testsuite name="kapruka-acc-creation.spec.ts" timestamp="2026-07-21T03:40:14.112Z" hostname="chromium" tests="1" failures="0" skipped="0" time="4.406" errors="0">
+<testcase name="Kapruka account creation › valid data entry fills the form and submits" classname="kapruka-acc-creation.spec.ts" time="4.406">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-artifacts\kapruka-acc-creation-Kapru-20a3c--fills-the-form-and-submits-chromium\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

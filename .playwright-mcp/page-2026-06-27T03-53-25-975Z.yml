@@ -1,0 +1,104 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - link "logo area" [ref=e8] [cursor=pointer]:
+        - /url: https://www.kapruka.com
+        - img "logo area" [ref=e9]
+      - generic [ref=e13]:
+        - textbox "SEARCH PRODUCTS.." [ref=e14]
+        - button "online search" [ref=e15] [cursor=pointer]:
+          - img "Search" [ref=e16]
+      - generic [ref=e17]:
+        - combobox "Select Currency" [ref=e18]:
+          - option "INR" [selected]
+          - option "USD"
+        - combobox "Select language" [ref=e19]:
+          - option "Lang"
+          - option "සිං"
+          - option "Eng" [selected]
+        - link [ref=e22] [cursor=pointer]:
+          - /url: /shops/checkout/deliveryCartViewPage.jsp
+          - img [ref=e25]
+        - link "Check Order Status" [ref=e30] [cursor=pointer]:
+          - /url: https://www.kapruka.com/contactUs/orderStatus.jsp
+          - img "status" [ref=e31]
+        - link "Login to Your Account" [ref=e33] [cursor=pointer]:
+          - /url: https://www.kapruka.com/shops/customerAccounts/accountLogin.jsp
+          - img [ref=e34]
+    - list [ref=e38]:
+      - listitem [ref=e39]:
+        - generic [ref=e41] [cursor=pointer]: All Categories
+      - listitem [ref=e42]:
+        - link "Same Day Rush delivery" [ref=e43] [cursor=pointer]:
+          - /url: https://www.kapruka.com/online/samedaydelivery
+          - img "Same Day" [ref=e45]
+          - generic [ref=e46]: Rush delivery
+      - listitem [ref=e47]:
+        - link "On Sale" [ref=e48] [cursor=pointer]:
+          - /url: https://www.kapruka.com/online/promotions
+          - generic [ref=e50]: On Sale
+      - listitem [ref=e51]:
+        - link "Events" [ref=e52] [cursor=pointer]:
+          - /url: https://www.kapruka.com/shops/events_home.jsp
+          - generic [ref=e54]: Events
+      - listitem [ref=e55]:
+        - link "Brands" [ref=e56] [cursor=pointer]:
+          - /url: https://www.kapruka.com/online_brands.jsp
+          - generic [ref=e58]: Brands
+      - listitem [ref=e59]:
+        - link "For You" [ref=e60] [cursor=pointer]:
+          - /url: https://www.kapruka.com/online/combogifts
+          - generic [ref=e62]: For You
+  - generic [ref=e68]:
+    - list [ref=e69]:
+      - listitem [ref=e70]:
+        - link "Home" [ref=e71] [cursor=pointer]:
+          - /url: https://www.kapruka.com
+      - listitem [ref=e72]:
+        - link "/ Customer Account Login" [ref=e73] [cursor=pointer]:
+          - /url: "#"
+    - heading "Your Shopping Account" [level=1] [ref=e74]
+    - generic [ref=e78]:
+      - generic:
+        - generic [ref=e79]:
+          - img [ref=e81]
+          - heading "New Customers" [level=3] [ref=e82]
+          - paragraph [ref=e83]: If you create an account with us, you will get additional benefits such as order history, bonus cash and more.
+          - button "Create Account" [ref=e84] [cursor=pointer]
+        - generic [ref=e85]:
+          - heading "Kapruka Members" [level=3] [ref=e87]
+          - paragraph [ref=e88]: If you have a Kapruka account, then enter your e-mail and password here.
+          - generic [ref=e89]:
+            - textbox "Email address" [ref=e91]:
+              - /placeholder: Enter email
+            - textbox "Password" [ref=e93]
+            - button "Login" [ref=e95] [cursor=pointer]
+            - paragraph
+          - generic [ref=e96]:
+            - link "Forgot your password" [ref=e97] [cursor=pointer]:
+              - /url: https://www.kapruka.com/shops/customerAccounts/forgot_password.jsp
+            - text: "|"
+            - link "Account benefits" [ref=e98] [cursor=pointer]:
+              - /url: javascript:void(0);
+        - generic [ref=e99]:
+          - heading "Or Sign In With" [level=3] [ref=e101]
+          - generic [ref=e104] [cursor=pointer]:
+            - img [ref=e107]
+            - generic [ref=e114]: Signed in with Google
+  - contentinfo [ref=e115]:
+    - generic [ref=e117]:
+      - paragraph [ref=e119]:
+        - text: Kapruka.com -
+        - link "Sri Lanka's" [ref=e120] [cursor=pointer]:
+          - /url: https://www.kapruka.com/contactUs/about.html
+        - text: Largest Online Shop
+      - navigation [ref=e121]:
+        - generic [ref=e122]:
+          - link "About Kapruka" [ref=e123] [cursor=pointer]:
+            - /url: https://www.kapruka.com/contactUs/about.html
+          - text: "|"
+          - link "Contact Us" [ref=e124] [cursor=pointer]:
+            - /url: https://www.kapruka.com/contactUs/onlineHelpForm.jsp
+          - text: "|"
+          - link "Order Tracking" [ref=e125] [cursor=pointer]:
+            - /url: https://www.kapruka.com/contactUs/orderStatus.jsp
